@@ -16,14 +16,13 @@ Technical references related to the project
    * [APIs Provided](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#apis-provided)
    * [Database](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#database)
 
-## Development Lifecycle
-* [Software Development Methodology](https://github.com/miguel-osuna/Bookstore-App/wiki/Software-Development-Methodology)
-* [Project Management Software](https://github.com/miguel-osuna/Bookstore-App/wiki/Project-Management-Software)
-* [Git Workflow](https://github.com/miguel-osuna/Bookstore-App/wiki/Git-Workflow)
-
 ## DevOps
 * [CI-CD Tools](https://github.com/miguel-osuna/Bookstore-App/wiki/CI-CD-Tools)
 * [Application Environments](https://github.com/miguel-osuna/Bookstore-App/wiki/Application-Environments)
 * [Hosting](https://github.com/miguel-osuna/Bookstore-App/wiki/Hosting)
 
+## Development Lifecycle
+* [Software Development Methodology](https://github.com/miguel-osuna/Bookstore-App/wiki/Software-Development-Methodology)
+* [Project Management Software](https://github.com/miguel-osuna/Bookstore-App/wiki/Project-Management-Software)
+* [Git Workflow](https://github.com/miguel-osuna/Bookstore-App/wiki/Git-Workflow)
 
