@@ -22,7 +22,7 @@ Technical references related to the project
 * [Hosting](https://github.com/miguel-osuna/Bookstore-App/wiki/Hosting)
 
 ## Development Lifecycle
-* [Software Development Methodology](https://github.com/miguel-osuna/Bookstore-App/wiki/Software-Development-Methodology)
+* [Development Methodology](https://github.com/miguel-osuna/Bookstore-App/wiki/Development-Methodology)
 * [Project Management Software](https://github.com/miguel-osuna/Bookstore-App/wiki/Project-Management-Software)
 * [Git Workflow](https://github.com/miguel-osuna/Bookstore-App/wiki/Git-Workflow)
 * [Tools](https://github.com/miguel-osuna/Bookstore-App/wiki/Tools)
