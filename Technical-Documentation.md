@@ -2,8 +2,8 @@
 Technical references related to the project
 
 ## Codebase
-* [Front-end] (link)
-* [Back-end] (link)
+* [Front-end Codebase] (link)
+* [Back-end Codebase] (link)
 
 ## Development Lifecycle
 * [Software Development Methodology] (link)
