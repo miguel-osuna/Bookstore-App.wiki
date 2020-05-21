@@ -2,17 +2,27 @@
 Technical references related to the project
 
 ## Codebase
-* [Front-end Codebase] (link)
-* [Back-end Codebase] (link)
+* [Front-end Codebase](https://github.com/miguel-osuna/Bookstore-App/wiki/Front-end-Codebase#front-end-codebase)
+   * [Programming Language](https://github.com/miguel-osuna/Bookstore-App/wiki/Front-end-Codebase#programming-language)
+   * [Framework](https://github.com/miguel-osuna/Bookstore-App/wiki/Front-end-Codebase#framework)
+   * [Code Style Guide](https://github.com/miguel-osuna/Bookstore-App/wiki/Front-end-Codebase#code-style-guide)
+   * [Project Structure](https://github.com/miguel-osuna/Bookstore-App/wiki/Front-end-Codebase#project-structure)
+   * [APIs Consumed](https://github.com/miguel-osuna/Bookstore-App/wiki/Front-end-Codebase#apis-consumed)
+* [Back-end Codebase](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#back-end-codebase)
+   * [Programming Language](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#programming-language)
+   * [Framework](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#framework)
+   * [Code Style Guide](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#code-style-guide)
+   * [Project Structure](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#project-structure)
+   * [APIs Consumed](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#apis-consumed)
 
 ## Development Lifecycle
-* [Software Development Methodology] (link)
-* [Project Management Software] (link)
-* [Git Workflow] (link)
+* [Software Development Methodology](https://github.com/miguel-osuna/Bookstore-App/wiki/Software-Development-Methodology)
+* [Project Management Software](https://github.com/miguel-osuna/Bookstore-App/wiki/Project-Management-Software)
+* [Git Workflow](https://github.com/miguel-osuna/Bookstore-App/wiki/Git-Workflow)
 
 ## DevOps
-* [CI/CD Tools] (link)
-* [Application Environments] (link)
-* [Cloud Service Provider] (link)
+* [CI-CD Tools](https://github.com/miguel-osuna/Bookstore-App/wiki/CI-CD-Tools)
+* [Application Environments](https://github.com/miguel-osuna/Bookstore-App/wiki/Application-Environments)
+* [Hosting](https://github.com/miguel-osuna/Bookstore-App/wiki/Hosting)
 
 
