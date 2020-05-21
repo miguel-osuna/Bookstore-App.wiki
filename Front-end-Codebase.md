@@ -46,5 +46,5 @@ This is the folder structure
 These are the details
 ```
 
-## APIs Provided or Consumed
+## APIs Consumed
 ### [Back-end API] (link)
