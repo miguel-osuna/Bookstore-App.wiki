@@ -13,7 +13,7 @@ Technical references related to the project
    * [Framework](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#framework)
    * [Code Style Guide](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#code-style-guide)
    * [Project Structure](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#project-structure)
-   * [APIs Consumed](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#apis-consumed)
+   * [APIs Provided](https://github.com/miguel-osuna/Bookstore-App/wiki/Back-end-Codebase#apis-provided)
 
 ## Development Lifecycle
 * [Software Development Methodology](https://github.com/miguel-osuna/Bookstore-App/wiki/Software-Development-Methodology)
