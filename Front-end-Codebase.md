@@ -6,30 +6,30 @@
 
 ### CSS
 * Dependencies
-   * [Dependency 1] (link)
-   * [Dependency 2] (link)
+   * [Dependency 1](#)
+   * [Dependency 2](#)
 * References
-   * [Reference 1] (link)
-   * [Reference 2] (link)
+   * [Reference 1](#)
+   * [Reference 2](#)
 
 ### Javascript
 * Dependencies
-   * [Dependency 1] (link)
-   * [Dependency 2] (link)
+   * [Dependency 1](#)
+   * [Dependency 2](#)
 * References
-   * [Reference 1] (link)
-   * [Reference 2] (link)
+   * [Reference 1](#)
+   * [Reference 2](#)
 
 ## Framework 
 
 ### React.js
 
 * Dependencies
-   * [Dependency 1] (link)
-   * [Dependency 2] (link)
+   * [Dependency 1](#)
+   * [Dependency 2](#)
 * References
-   * [Reference 1] (link)
-   * [Reference 2] (link)
+   * [Reference 1](#)
+   * [Reference 2](#)
 
 ## Code Style Guide
 ### React Style Guide
@@ -47,4 +47,4 @@ These are the details
 ```
 
 ## APIs Consumed
-### [Back-end API] (link)
+### [Back-end API](#)
