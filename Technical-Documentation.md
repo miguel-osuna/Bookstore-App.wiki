@@ -25,4 +25,5 @@ Technical references related to the project
 * [Software Development Methodology](https://github.com/miguel-osuna/Bookstore-App/wiki/Software-Development-Methodology)
 * [Project Management Software](https://github.com/miguel-osuna/Bookstore-App/wiki/Project-Management-Software)
 * [Git Workflow](https://github.com/miguel-osuna/Bookstore-App/wiki/Git-Workflow)
+* [Tools](https://github.com/miguel-osuna/Bookstore-App/wiki/Tools)
 
